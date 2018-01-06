@@ -12,3 +12,10 @@ Unzip the downloaded DIST.zip file
   ```perl
  sudo nohup java -jar ServerChecker.jar 2>&1 &
  ```
+
+
+
+Credits
+=======
+
+* Hasan SARMAN https://radonrad.com
