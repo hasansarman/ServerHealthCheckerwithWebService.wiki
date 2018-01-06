@@ -38,3 +38,12 @@ $.ajax({
 ```
 
 Because of the CORS , we are offering our customers to use REST, it is easier to implement REST with its default JSON response via jsonp callbacks as the sample describes.
+
+
+
+
+
+Credits
+=======
+
+* Hasan SARMAN https://radonrad.com
