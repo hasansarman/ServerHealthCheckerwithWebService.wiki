@@ -1,17 +1,22 @@
 ### Rest Functions
 By default system using REST. there is plenty of functions for this rest server..
-` WEBSERVICE_TYPE = rest`
+```perl
+ WEBSERVICE_TYPE = rest 
+```
 
 in order for you to test a rest function please visit the link below
+```perl
 http://[serverip]:[port]/StatusWebServiceRest/[function_name]/[user name]/[password]
-`
+```
+
+```perl
 [serverip] => your host name like radonrad.com or your server outer ip 188.123.33.xx
 [port]=> your web service port Default is 9898
 [function_name]=> like JsonStatusFull, check below for extra info..
 [user name]=> your username which is inside configuration file Default is: admin
 [password]=> your password which is located inside configuration file Default is :{}0-9-0980-9oijgiyg@#@$%
 
-`
+```
 
 
 #### Functions
