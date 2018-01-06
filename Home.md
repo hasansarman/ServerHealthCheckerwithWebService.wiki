@@ -17,15 +17,15 @@ In contrary to all other server checking softwares we provide IOS  & Android App
 
 1. [Installation](https://github.com/hasansarman/ServerHealthCheckerwithWebService/wiki/Installation)
 
-2. [Alternative Installation Methods]()
+2. [Alternative Installation Methods](https://github.com/hasansarman/ServerHealthCheckerwithWebService/wiki/Alternative-Installation-Methods)
 
-3. [Configuration File]()
+3. [Configuration File](https://github.com/hasansarman/ServerHealthCheckerwithWebService/wiki/Configuration-File)
 
-4. [Rest Functions]()
+4. [Rest Functions](https://github.com/hasansarman/ServerHealthCheckerwithWebService/wiki/Rest-Functions)
  
-5. [Soap Functions]()
+5. [Soap Functions](https://github.com/hasansarman/ServerHealthCheckerwithWebService/wiki/Soap-Functions)
 
-6. [Writing your own app using ServerChecker API]()
+6. [Writing your own app using ServerChecker API](https://github.com/hasansarman/ServerHealthCheckerwithWebService/wiki/Writing-your-own-app-using-ServerChecker-API)
 
 Help us out by forking the repo..
 
