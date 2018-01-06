@@ -1,5 +1,6 @@
 ### Alternative Installation Methods
-Download precompiled binary [Download Link] (https://github.com/hasansarman/ServerHealthCheckerwithWebService/raw/master/DIST/DIST.zip)
+Download precompiled binary 
+[Download Link](https://github.com/hasansarman/ServerHealthCheckerwithWebService/raw/master/DIST/DIST.zip)
 
 Unzip the downloaded DIST.zip file
  ```perl
