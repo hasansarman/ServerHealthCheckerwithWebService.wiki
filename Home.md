@@ -15,7 +15,7 @@ In contrary to all other server checking softwares we provide IOS  & Android App
 [JDK JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 
-1. [Installation] ()
+1. [Installation] (https://github.com/hasansarman/ServerHealthCheckerwithWebService/wiki/Installation)
 
 2. [Alternative Installation Methods]()
 
