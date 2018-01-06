@@ -1,3 +1,4 @@
+```xml
 <application xmlns="http://wadl.dev.java.net/2009/02">
 <doc xmlns:jersey="http://jersey.java.net/" jersey:generatedBy="Jersey: 2.7 2014-03-12 18:11:31"/>
 <doc xmlns:jersey="http://jersey.java.net/" jersey:hint="This is simplified WADL with user and core resources only. To get full WADL with extended resources use the query parameter detail. Link: http://xxx.xxx.xxx.xxx:9898/application.wadl?detail=true"/>
@@ -192,3 +193,5 @@
 </resource>
 </resources>
 </application>
+
+```
