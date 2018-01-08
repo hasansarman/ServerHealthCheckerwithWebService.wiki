@@ -2,7 +2,7 @@
 for additional installation methods please check this topic.
  Add ubuntu ppa to your system.
   ```perl
- sudo add-apt-repository ppa:hasansarman/serverchecker
+ sudo add-apt-repository ppa:hasansarman/serverhealthchecker
 
  ```
  ### Update package lists
